@@ -8,5 +8,6 @@
   * 자연어 처리에 필요한 패키지들을 설치한다.
     * pandas. sklearn. tensorflow
     * nltk. gensim. 
+    * konlpy
 
 
